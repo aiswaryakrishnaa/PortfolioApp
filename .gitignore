@@ -1,0 +1,21 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Unused raw / duplicate / private screenshots (kept locally, excluded from public repo)
+assets/proset/*-landscape.png
+assets/proset/*-portrait.png
+assets/proset/icon.jpeg
+assets/proset/screens/1000093934.png
+assets/careex/icon.jpeg
+assets/careex/WhatsApp Image 2026-09-18 at 11.14.56 AM (1).jpeg
+assets/careex/WhatsApp Image 2026-09-18 at 11.14.57 AM.jpeg
+assets/careex/WhatsApp Image 2026-09-18 at 11.14.57 AM (1).jpeg
+assets/careex/WhatsApp Image 2026-12-11 at 6.05.44 PM (1).jpeg
+assets/careex/WhatsApp Image 2026-12-11 at 6.05.45 PM (1).jpeg
+assets/careex/WhatsApp Image 2026-12-11 at 6.05.45 PM (2).jpeg
+assets/careex/WhatsApp Image 2026-12-11 at 6.05.47 PM.jpeg
+assets/erp/WhatsApp Image 2026-12-11 at 6.10.52 PM.jpeg
+assets/erp/WhatsApp Image 2026-12-11 at 6.10.53 PM.jpeg
+assets/erp/WhatsApp Image 2026-12-11 at 6.10.55 PM (2).jpeg
