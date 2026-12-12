@@ -3,23 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aiswarya Krishna — Mobile Application Developer &amp; Software Trainer</title>
-  <meta name="description" content="Portfolio of Aiswarya Krishna — Mobile Application Developer (Flutter, Dart, Android Java, IoT/ESP8266) and Software Trainer with 4.5+ years of experience delivering production apps on Google Play." />
-  <meta property="og:title" content="Aiswarya Krishna — Mobile Application Developer &amp; Software Trainer" />
-  <meta property="og:description" content="4.5+ years building production Flutter &amp; Android mobile apps, IoT integrations, and mentoring developers." />
+  <title>Aiswarya Krishna — Mobile Application Developer</title>
+  <meta name="description" content="Aiswarya Krishna — Mobile Application Developer (Flutter, Dart, Android Java, IoT) &amp; Software Trainer with 4.5+ years of experience." />
+  <meta property="og:title" content="Aiswarya Krishna — Mobile Application Developer" />
+  <meta property="og:description" content="Flutter &amp; Android Developer with 4.5+ years of experience building production Google Play apps, IoT integrations, and mentoring developers." />
   <meta property="og:type" content="website" />
 
-  <!-- Custom SVG Favicon -->
+  <!-- SVG Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563EB'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='Poppins,system-ui,-apple-system,sans-serif' font-weight='700' font-size='25' letter-spacing='-0.5'%3EAK%3C/text%3E%3C/svg%3E" />
 
-  <!-- Fonts: Poppins (Display/Headings) + Inter (Body/UI) -->
+  <!-- Fonts: Poppins + Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
   <script>
-    // Prevent flash of wrong theme
     (function () {
       const saved = localStorage.getItem('ak-theme');
       const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -28,51 +27,41 @@
   </script>
 </head>
 <body>
-  <!-- Skip Link -->
-  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- Header / Navigation -->
+  <!-- Header -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Aiswarya Krishna Home">
         <span class="brand-mark" aria-hidden="true">AK</span>
-        <span class="brand-text">
-          <strong>Aiswarya Krishna</strong>
-          <small>Mobile Developer &amp; Trainer</small>
-        </span>
+        <span class="brand-name">Aiswarya Krishna</span>
       </a>
 
       <nav class="nav-desktop" aria-label="Primary navigation">
         <a href="#about" class="nav-link">About</a>
-        <a href="#projects" class="nav-link">Apps &amp; Work</a>
+        <a href="#projects" class="nav-link">Projects</a>
         <a href="#experience" class="nav-link">Experience</a>
         <a href="#skills" class="nav-link">Skills</a>
-        <a href="#education" class="nav-link">Education</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
 
       <div class="header-actions">
         <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Toggle color theme" title="Toggle light/dark mode">
-          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
           </svg>
-          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
         </button>
 
         <a href="assets/aiswaryakrishnaappdevcv.pdf" download="Aiswarya_Krishna_CV.pdf" class="btn btn-sm btn-primary nav-cv-btn">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-          <span>Download CV</span>
+          Download CV
         </a>
 
         <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -81,105 +70,72 @@
       </div>
     </div>
 
-    <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer" id="mobile-drawer" hidden>
       <nav class="mobile-nav" aria-label="Mobile navigation">
         <a href="#about" class="mobile-nav-link">About</a>
-        <a href="#projects" class="mobile-nav-link">Apps &amp; Work</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
         <a href="#experience" class="mobile-nav-link">Experience</a>
         <a href="#skills" class="mobile-nav-link">Skills</a>
-        <a href="#education" class="mobile-nav-link">Education</a>
         <a href="#contact" class="mobile-nav-link">Contact</a>
         <a href="assets/aiswaryakrishnaappdevcv.pdf" download="Aiswarya_Krishna_CV.pdf" class="btn btn-primary mobile-cv-btn">
-          Download Resume (PDF)
+          Download CV (PDF)
         </a>
       </nav>
     </div>
   </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="hero" id="top">
-      <div class="hero-bg" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-content">
-          <div class="status-pill">
+          <p class="hero-kicker">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>R&amp;D Mobile Developer at SMEC Technologies · Kochi, India</span>
-          </div>
+            Mobile Application Developer · Kochi, India
+          </p>
 
           <h1 class="hero-title">
-            Engineering reliable <span class="text-accent">Flutter &amp; Android</span> apps — and mentoring the next wave of developers.
+            Hi, I'm <span class="text-accent">Aiswarya Krishna</span>.
           </h1>
 
           <p class="hero-subtitle">
-            I'm <strong>Aiswarya Krishna</strong>, a Mobile Application Developer and Software Trainer with <strong>4.5+ years of experience</strong> building <strong>5 mobile apps</strong> (3 live on Google Play &amp; 2 in active development), client TV display kiosk apps (KIOSK WEB), and embedded IoT integrations (ESP8266), alongside leading hands-on technical training.
+            Flutter &amp; Android Developer and Software Trainer with <strong>4.5+ years of experience</strong> building production mobile apps, client kiosk displays, and ESP8266 IoT integrations.
           </p>
 
           <div class="hero-cta">
-            <a href="#projects" class="btn btn-primary btn-lg">
-              <span>Explore Live Apps</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="5" y1="12" x2="19" y2="12"></line>
-                <polyline points="12 5 19 12 12 19"></polyline>
-              </svg>
-            </a>
-            <a href="#contact" class="btn btn-outline btn-lg">Get in Touch</a>
-            <a href="assets/aiswaryakrishnaappdevcv.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">
-              View CV
-            </a>
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="assets/aiswaryakrishnaappdevcv.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View CV</a>
+            <a href="#contact" class="btn btn-ghost">Contact</a>
           </div>
 
-          <div class="hero-quick-links" aria-label="Quick contact and store links">
-            <button type="button" class="quick-chip copy-trigger" data-copy="aiswaryakrishnaaa847@gmail.com" title="Copy email address">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-              </svg>
-              <span>aiswaryakrishnaaa847@gmail.com</span>
-            </button>
-            <a href="https://www.linkedin.com/in/aiswarya-krishnaa" target="_blank" rel="noopener noreferrer" class="quick-chip">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                <rect x="2" y="9" width="4" height="12"></rect>
-                <circle cx="4" cy="4" r="2"></circle>
-              </svg>
-              <span>linkedin.com/in/aiswarya-krishnaa</span>
-            </a>
-            <span class="quick-chip">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
-                <circle cx="12" cy="10" r="3"></circle>
-              </svg>
-              <span>Kochi &amp; Wayanad, Kerala</span>
-            </span>
+          <div class="hero-stats" aria-label="Quick overview">
+            <div>
+              <strong>4.5+ yrs</strong>
+              <span>Experience</span>
+            </div>
+            <div>
+              <strong>5 Apps</strong>
+              <span>3 Live · 2 In Progress</span>
+            </div>
+            <div>
+              <strong>Flutter &amp; IoT</strong>
+              <span>Mobile, Web &amp; ESP8266</span>
+            </div>
           </div>
         </div>
 
-        <!-- Interactive Live App Phone Showcase -->
+        <!-- Clean Live App Preview -->
         <div class="hero-visual">
           <div class="showcase-shell">
-            <div class="showcase-tabs" role="tablist" aria-label="Published Google Play apps preview">
-              <button type="button" class="showcase-tab is-active" role="tab" aria-selected="true" data-app="smecim">
-                <span class="tab-dot"></span>SMECIM
-              </button>
-              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-app="proset360">
-                <span class="tab-dot"></span>ProSet360
-              </button>
-              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-app="erp">
-                <span class="tab-dot"></span>SMEC ERP
-              </button>
+            <div class="showcase-tabs" role="tablist" aria-label="Published Google Play apps">
+              <button type="button" class="showcase-tab is-active" role="tab" aria-selected="true" data-app="smecim">SMECIM</button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-app="proset360">ProSet360</button>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false" data-app="erp">SMEC ERP</button>
             </div>
 
             <div class="phone-frame has-screenshot" id="phone-frame" aria-live="polite">
               <div class="phone-notch" aria-hidden="true"></div>
-              <div class="phone-status-bar" aria-hidden="true">
-                <span>9:41</span>
-                <span class="phone-signals">5G · 100%</span>
-              </div>
-
               <div class="phone-screen" id="phone-screen">
-                <!-- Populated & updated dynamically by script.js -->
                 <div class="phone-shot-stage is-raw-shot">
                   <img src="assets/careex/WhatsApp%20Image%202026-12-11%20at%206.05.45%20PM.jpeg" alt="SMECIM Student Dashboard screenshot" class="phone-shot-img" />
                 </div>
@@ -195,513 +151,304 @@
                   </div>
                 </div>
                 <a href="https://play.google.com/store/apps/details?id=com.smecim.app" target="_blank" rel="noopener noreferrer" class="phone-play-cta">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M3.609 1.814 13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198 2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658 16.8 8.99l-2.302 2.302-8.634-8.634z"/>
-                  </svg>
-                  <span>Open on Google Play</span>
+                  <span>Open on Google Play &nearr;</span>
                 </a>
               </div>
             </div>
-
-            <div class="showcase-pipeline" aria-label="Upcoming mobile apps in development">
-              <span class="pipeline-dot" aria-hidden="true"></span>
-              <span>In Progress: <strong>SERVNET</strong> &amp; <strong>CXGATE</strong> · + <strong>KIOSK WEB</strong></span>
-            </div>
-
-            <div class="floating-badge floating-badge-top">
-              <span class="badge-mono">Flutter &amp; Dart</span>
-              <span class="badge-sub">Cross-platform R&amp;D</span>
-            </div>
-            <div class="floating-badge floating-badge-bottom">
-              <span class="badge-mono">ESP8266 IoT</span>
-              <span class="badge-sub">Wi-Fi Device Control</span>
-            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Impact Metrics Strip -->
-    <section class="metrics-strip" aria-label="Career highlights">
-      <div class="container metrics-grid">
-        <div class="metric-item reveal">
-          <span class="metric-value">4.5+</span>
-          <span class="metric-label">Years of Experience</span>
-          <span class="metric-note">Mobile engineering, web &amp; technical mentoring</span>
-        </div>
-        <div class="metric-item reveal">
-          <span class="metric-value">5</span>
-          <span class="metric-label">Mobile Applications</span>
-          <span class="metric-note">3 live on Google Play · 2 in progress (SERVNET, CXGATE)</span>
-        </div>
-        <div class="metric-item reveal">
-          <span class="metric-value">IoT</span>
-          <span class="metric-label">Embedded Integration</span>
-          <span class="metric-note">ESP8266 Wi-Fi real-time telemetry &amp; control</span>
-        </div>
-        <div class="metric-item reveal">
-          <span class="metric-value">10+</span>
-          <span class="metric-label">Technologies Mentored</span>
-          <span class="metric-note">Flutter, Java, Python, Django, React, Node &amp; SQL</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="section" id="about">
+    <!-- About -->
+    <section class="section section-alt" id="about">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">01 / Profile</span>
-          <h2 class="section-title">Bridging production mobile engineering with hands-on technical mentorship.</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="about-story reveal">
-            <p class="lead-paragraph">
-              I design, build, test, and ship cross-platform mobile applications that solve real operational problems — from enterprise resource planning and facility asset monitoring to campus fee &amp; exam platforms.
-            </p>
-            <p>
-              Currently working in the <strong>R&amp;D Department at SMEC Technologies (c/o SMEC Automation Pvt Ltd)</strong> in Kochi, I specialize in Flutter, Dart, Android (Java), RESTful API integration, authentication workflows, and Google Play Console release engineering. My work also extends beyond screens into embedded hardware — connecting mobile apps to <strong>ESP8266</strong> modules for real-time Wi-Fi communication and remote control.
-            </p>
-            <p>
-              Alongside engineering, I am deeply passionate about <strong>technical training and mentoring</strong>. Having trained aspiring developers in Flutter, Android Java, Python (Django &amp; Flask), Java, PHP, React, Node, MySQL, and modern frontend foundations, I focus on clean architecture, debugging discipline, and project-based problem solving.
-            </p>
+        <div class="about-simple reveal">
+          <div class="section-heading">
+            <h2 class="section-title">About</h2>
           </div>
-
-          <div class="about-pillars reveal">
-            <article class="pillar-card">
-              <div class="pillar-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
-                  <line x1="12" y1="18" x2="12.01" y2="18"></line>
-                </svg>
-              </div>
-              <div>
-                <h3>Production Mobile Engineering</h3>
-                <p>Clean modular Flutter &amp; Android architectures, responsive UI/UX, asynchronous REST API integration, and full Google Play deployment pipelines.</p>
-              </div>
-            </article>
-
-            <article class="pillar-card">
-              <div class="pillar-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M5 12.55a11 11 0 0 1 14.08 0"></path>
-                  <path d="M1.42 9a16 16 0 0 1 21.16 0"></path>
-                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path>
-                  <line x1="12" y1="20" x2="12.01" y2="20"></line>
-                </svg>
-              </div>
-              <div>
-                <h3>Hardware &amp; Backend Integration</h3>
-                <p>Bridging mobile apps with MySQL-backed APIs and embedded ESP8266 devices for real-time data exchange and remote hardware control.</p>
-              </div>
-            </article>
-
-            <article class="pillar-card">
-              <div class="pillar-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
-                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
-                </svg>
-              </div>
-              <div>
-                <h3>Software Training &amp; Operations</h3>
-                <p>Mentoring developers through real-world projects while bringing operational leadership experience across inventory, fulfillment, and web systems.</p>
-              </div>
-            </article>
+          <div class="about-body">
+            <p class="lead-paragraph">
+              I'm a Mobile Application Developer in the R&amp;D Department at <strong>SMEC Technologies</strong>, Kochi, specializing in Flutter, Dart, Android (Java), REST APIs, and Google Play delivery.
+            </p>
+            <p>
+              I have built <strong>5 mobile applications</strong> (3 published on Google Play and 2 in active development), client TV display apps (<strong>KIOSK WEB</strong>), and Wi-Fi hardware controls with <strong>ESP8266</strong> — alongside mentoring aspiring developers across mobile and full-stack web technologies.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Featured Apps & Projects Section -->
-    <section class="section section-alt" id="projects">
+    <!-- Projects -->
+    <section class="section" id="projects">
       <div class="container">
         <div class="section-header-row reveal">
           <div>
-            <span class="eyebrow">02 / Featured Work</span>
-            <h2 class="section-title">Production Apps &amp; Engineering Projects</h2>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-subtitle">Live Google Play apps, upcoming releases, and R&amp;D builds.</p>
           </div>
 
-          <div class="filter-group" role="group" aria-label="Filter projects by category">
-            <button type="button" class="filter-btn is-active" data-filter="all">All Work</button>
+          <div class="filter-group" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
             <button type="button" class="filter-btn" data-filter="playstore">Google Play (3)</button>
             <button type="button" class="filter-btn" data-filter="inprogress">In Progress (2)</button>
-            <button type="button" class="filter-btn" data-filter="web">Web &amp; Kiosk</button>
-            <button type="button" class="filter-btn" data-filter="iot">IoT &amp; R&amp;D</button>
+            <button type="button" class="filter-btn" data-filter="web-iot">Web &amp; IoT</button>
           </div>
         </div>
 
         <div class="projects-grid" id="projects-grid">
-          <!-- Card 1: SMECIM -->
-          <article class="project-card project-featured reveal" data-category="playstore">
+          <!-- SMECIM -->
+          <article class="project-card reveal" data-category="playstore">
             <div class="project-top">
-              <div class="project-brand">
-                <span class="project-monogram monogram-teal">SM</span>
-                <div>
-                  <span class="project-badge badge-live">Live on Google Play</span>
+              <div>
+                <div class="project-title-row">
                   <h3 class="project-title">SMECIM</h3>
-                  <span class="project-pkg">com.smecim.app</span>
+                  <span class="status-tag status-live">Google Play</span>
                 </div>
+                <p class="project-desc">
+                  Student campus app for fee installments, UPI payments, camera-proctored exams, and results.
+                </p>
               </div>
-              <a href="https://play.google.com/store/apps/details?id=com.smecim.app" target="_blank" rel="noopener noreferrer" class="play-link-pill" aria-label="View SMECIM on Google Play">
-                <span>Play Store</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
+              <a href="https://play.google.com/store/apps/details?id=com.smecim.app" target="_blank" rel="noopener noreferrer" class="play-link" aria-label="SMECIM on Google Play">
+                Play Store &nearr;
               </a>
             </div>
 
-            <p class="project-desc">
-              Official student campus services mobile application for SMECIM (SMEC Institute of Management). Enables students to sign in via admission number, track course-wise fee installments, pay securely with UPI, attempt camera-proctored exams, and review published results.
-            </p>
-
-            <div class="card-gallery" aria-label="SMECIM app screenshots">
-              <button type="button" class="shot-thumb" data-gallery-app="smecim" data-gallery-index="0" aria-label="View SMECIM Student Dashboard screenshot">
-                <img src="assets/careex/WhatsApp%20Image%202026-12-11%20at%206.05.45%20PM.jpeg" alt="SMECIM Student Dashboard" loading="lazy" />
-                <span>Dashboard</span>
+            <div class="card-gallery" aria-label="SMECIM screenshots">
+              <button type="button" class="shot-thumb" data-gallery-app="smecim" data-gallery-index="0" aria-label="SMECIM Dashboard">
+                <img src="assets/careex/WhatsApp%20Image%202026-12-11%20at%206.05.45%20PM.jpeg" alt="SMECIM Dashboard" loading="lazy" />
               </button>
-              <button type="button" class="shot-thumb" data-gallery-app="smecim" data-gallery-index="1" aria-label="View SMECIM Course Details screenshot">
-                <img src="assets/careex/WhatsApp%20Image%202026-12-11%20at%206.05.46%20PM%20(1).jpeg" alt="SMECIM Course Details and Fee Progress" loading="lazy" />
-                <span>Course Fees</span>
+              <button type="button" class="shot-thumb" data-gallery-app="smecim" data-gallery-index="1" aria-label="SMECIM Course Fees">
+                <img src="assets/careex/WhatsApp%20Image%202026-12-11%20at%206.05.46%20PM%20(1).jpeg" alt="SMECIM Course Fees" loading="lazy" />
               </button>
-              <button type="button" class="shot-thumb" data-gallery-app="smecim" data-gallery-index="3" aria-label="View SMECIM Payment History screenshot">
-                <img src="assets/careex/WhatsApp%20Image%202026-12-11%20at%206.05.46%20PM%20(2).jpeg" alt="SMECIM Payment History" loading="lazy" />
-                <span>Payments</span>
-              </button>
-              <button type="button" class="shot-thumb" data-gallery-app="smecim" data-gallery-index="5" aria-label="View SMECIM Exams screenshot">
+              <button type="button" class="shot-thumb" data-gallery-app="smecim" data-gallery-index="5" aria-label="SMECIM Exams">
                 <img src="assets/careex/WhatsApp%20Image%202026-12-11%20at%206.05.46%20PM.jpeg" alt="SMECIM Exams" loading="lazy" />
-                <span>Exams +4</span>
+                <span class="more-count">+5</span>
               </button>
             </div>
-
-            <ul class="project-highlights">
-              <li>Secure UPI payment flows (Google Pay, PhonePe, Paytm, BHIM &amp; QR scan)</li>
-              <li>Camera-monitored online examination workflow with paper submission</li>
-              <li>Published results, answer review, and unified student dashboard</li>
-            </ul>
 
             <div class="project-footer">
               <div class="tag-list">
                 <span class="tag">Flutter</span>
-                <span class="tag">Dart</span>
                 <span class="tag">REST APIs</span>
                 <span class="tag">UPI</span>
-                <span class="tag">Camera Proctoring</span>
               </div>
               <button type="button" class="text-btn inspect-project-btn" data-project-id="smecim">
-                Inspect details &rarr;
+                Details &rarr;
               </button>
             </div>
           </article>
 
-          <!-- Card 2: ProSet360 -->
-          <article class="project-card project-featured reveal" data-category="playstore">
+          <!-- ProSet360 -->
+          <article class="project-card reveal" data-category="playstore">
             <div class="project-top">
-              <div class="project-brand">
-                <span class="project-monogram monogram-amber">P3</span>
-                <div>
-                  <span class="project-badge badge-live">Live on Google Play</span>
+              <div>
+                <div class="project-title-row">
                   <h3 class="project-title">ProSet360</h3>
-                  <span class="project-pkg">com.smec.proset360</span>
+                  <span class="status-tag status-live">Google Play</span>
                 </div>
+                <p class="project-desc">
+                  Real-time asset monitoring, start/stop operations, incident reporting, and field inspections.
+                </p>
               </div>
-              <a href="https://play.google.com/store/apps/details?id=com.smec.proset360" target="_blank" rel="noopener noreferrer" class="play-link-pill" aria-label="View ProSet360 on Google Play">
-                <span>Play Store</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
+              <a href="https://play.google.com/store/apps/details?id=com.smec.proset360" target="_blank" rel="noopener noreferrer" class="play-link" aria-label="ProSet360 on Google Play">
+                Play Store &nearr;
               </a>
             </div>
 
-            <p class="project-desc">
-              Real-time facility and asset operations management platform designed for operations managers to monitor assets, trigger operations, log incidents, and run compliance inspections from the field.
-            </p>
-
-            <div class="card-gallery" aria-label="ProSet360 app screenshots">
-              <button type="button" class="shot-thumb" data-gallery-app="proset360" data-gallery-index="0" aria-label="View ProSet360 Home Dashboard screenshot">
-                <img src="assets/proset/screens/1000093937.png" alt="ProSet360 Home Dashboard" loading="lazy" />
-                <span>Dashboard</span>
+            <div class="card-gallery" aria-label="ProSet360 screenshots">
+              <button type="button" class="shot-thumb" data-gallery-app="proset360" data-gallery-index="0" aria-label="ProSet360 Dashboard">
+                <img src="assets/proset/screens/1000093937.png" alt="ProSet360 Dashboard" loading="lazy" />
               </button>
-              <button type="button" class="shot-thumb" data-gallery-app="proset360" data-gallery-index="1" aria-label="View ProSet360 Assets List screenshot">
-                <img src="assets/proset/screens/1000093910.png" alt="ProSet360 Assets List" loading="lazy" />
-                <span>Assets</span>
+              <button type="button" class="shot-thumb" data-gallery-app="proset360" data-gallery-index="1" aria-label="ProSet360 Assets">
+                <img src="assets/proset/screens/1000093910.png" alt="ProSet360 Assets" loading="lazy" />
               </button>
-              <button type="button" class="shot-thumb" data-gallery-app="proset360" data-gallery-index="3" aria-label="View ProSet360 Asset Operation screenshot">
-                <img src="assets/proset/screens/1000093931.png" alt="ProSet360 Asset Operation Control" loading="lazy" />
-                <span>Operations</span>
-              </button>
-              <button type="button" class="shot-thumb" data-gallery-app="proset360" data-gallery-index="5" aria-label="View ProSet360 Incident Reporting screenshot">
-                <img src="assets/proset/screens/1000093928.png" alt="ProSet360 Incident Report" loading="lazy" />
-                <span>Incidents +6</span>
+              <button type="button" class="shot-thumb" data-gallery-app="proset360" data-gallery-index="5" aria-label="ProSet360 Incidents">
+                <img src="assets/proset/screens/1000093928.png" alt="ProSet360 Incidents" loading="lazy" />
+                <span class="more-count">+7</span>
               </button>
             </div>
-
-            <ul class="project-highlights">
-              <li>Real-time asset status sync, operator assignments &amp; one-tap start/stop controls</li>
-              <li>Incident reporting pipeline with follow-up alerts and status analytics</li>
-              <li>Customizable inspection checklists, schedules, and audit history</li>
-            </ul>
 
             <div class="project-footer">
               <div class="tag-list">
                 <span class="tag">Flutter</span>
-                <span class="tag">Dart</span>
                 <span class="tag">Real-Time Sync</span>
-                <span class="tag">Notifications</span>
-                <span class="tag">Clean Architecture</span>
+                <span class="tag">Alerts</span>
               </div>
               <button type="button" class="text-btn inspect-project-btn" data-project-id="proset360">
-                Inspect details &rarr;
+                Details &rarr;
               </button>
             </div>
           </article>
 
-          <!-- Card 3: SMEC ERP -->
-          <article class="project-card project-featured reveal" data-category="playstore">
+          <!-- SMEC ERP -->
+          <article class="project-card reveal" data-category="playstore">
             <div class="project-top">
-              <div class="project-brand">
-                <span class="project-monogram monogram-slate">ER</span>
-                <div>
-                  <span class="project-badge badge-live">Live on Google Play</span>
+              <div>
+                <div class="project-title-row">
                   <h3 class="project-title">SMEC ERP</h3>
-                  <span class="project-pkg">com.lenovo.erp</span>
+                  <span class="status-tag status-live">Google Play</span>
                 </div>
+                <p class="project-desc">
+                  Enterprise mobile app for attendance clock-in, leave approvals, timesheets, tasks, and material requests.
+                </p>
               </div>
-              <a href="https://play.google.com/store/apps/details?id=com.lenovo.erp" target="_blank" rel="noopener noreferrer" class="play-link-pill" aria-label="View SMEC ERP on Google Play">
-                <span>Play Store</span>
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                  <polyline points="15 3 21 3 21 9"></polyline>
-                  <line x1="10" y1="14" x2="21" y2="3"></line>
-                </svg>
+              <a href="https://play.google.com/store/apps/details?id=com.lenovo.erp" target="_blank" rel="noopener noreferrer" class="play-link" aria-label="SMEC ERP on Google Play">
+                Play Store &nearr;
               </a>
             </div>
 
-            <p class="project-desc">
-              All-in-one enterprise resource management mobile app built to streamline daily organizational operations across employee dashboards, attendance clock-in, leave approvals, timesheets, tasks, and material/purchase requests.
-            </p>
-
-            <div class="card-gallery" aria-label="SMEC ERP app screenshots">
-              <button type="button" class="shot-thumb" data-gallery-app="erp" data-gallery-index="0" aria-label="View SMEC ERP Dashboard screenshot">
-                <img src="assets/careex/WhatsApp%20Image%202026-12-11%20at%206.05.44%20PM.jpeg" alt="SMEC ERP Home Dashboard" loading="lazy" />
-                <span>Dashboard</span>
+            <div class="card-gallery" aria-label="SMEC ERP screenshots">
+              <button type="button" class="shot-thumb" data-gallery-app="erp" data-gallery-index="0" aria-label="SMEC ERP Dashboard">
+                <img src="assets/careex/WhatsApp%20Image%202026-12-11%20at%206.05.44%20PM.jpeg" alt="SMEC ERP Dashboard" loading="lazy" />
               </button>
-              <button type="button" class="shot-thumb" data-gallery-app="erp" data-gallery-index="2" aria-label="View SMEC ERP Clock-In Calendar screenshot">
-                <img src="assets/erp/WhatsApp%20Image%202026-12-11%20at%206.10.53%20PM%20(2).jpeg" alt="SMEC ERP Calendar Clock-In" loading="lazy" />
-                <span>Clock-In</span>
+              <button type="button" class="shot-thumb" data-gallery-app="erp" data-gallery-index="2" aria-label="SMEC ERP Clock-In">
+                <img src="assets/erp/WhatsApp%20Image%202026-12-11%20at%206.10.53%20PM%20(2).jpeg" alt="SMEC ERP Clock-In" loading="lazy" />
               </button>
-              <button type="button" class="shot-thumb" data-gallery-app="erp" data-gallery-index="4" aria-label="View SMEC ERP New Task Form screenshot">
-                <img src="assets/erp/WhatsApp%20Image%202026-12-11%20at%206.10.53%20PM%20(1).jpeg" alt="SMEC ERP Task Entry Form" loading="lazy" />
-                <span>Tasks</span>
-              </button>
-              <button type="button" class="shot-thumb" data-gallery-app="erp" data-gallery-index="5" aria-label="View SMEC ERP Material Requests screenshot">
-                <img src="assets/erp/WhatsApp%20Image%202026-12-11%20at%206.10.54%20PM%20(1).jpeg" alt="SMEC ERP Material Requests" loading="lazy" />
-                <span>Materials +4</span>
+              <button type="button" class="shot-thumb" data-gallery-app="erp" data-gallery-index="5" aria-label="SMEC ERP Materials">
+                <img src="assets/erp/WhatsApp%20Image%202026-12-11%20at%206.10.54%20PM%20(1).jpeg" alt="SMEC ERP Materials" loading="lazy" />
+                <span class="more-count">+5</span>
               </button>
             </div>
-
-            <ul class="project-highlights">
-              <li>Attendance clock-in/clock-out calendar &amp; leave application/approval workflows</li>
-              <li>Timesheet logging, daily task forms, and material/tool/purchase requests</li>
-              <li>Executive overview dashboard with quick actions for Leave, Task, Travel &amp; Bills</li>
-            </ul>
 
             <div class="project-footer">
               <div class="tag-list">
                 <span class="tag">Flutter</span>
                 <span class="tag">Android</span>
-                <span class="tag">ERP Workflows</span>
-                <span class="tag">Auth &amp; JSON</span>
-                <span class="tag">Play Console</span>
+                <span class="tag">ERP</span>
               </div>
               <button type="button" class="text-btn inspect-project-btn" data-project-id="erp">
-                Inspect details &rarr;
+                Details &rarr;
               </button>
             </div>
           </article>
 
-          <!-- Card 4: SERVNET (In Progress) -->
-          <article class="project-card reveal" data-category="inprogress">
+          <!-- SERVNET -->
+          <article class="project-card project-compact reveal" data-category="inprogress">
             <div class="project-top">
-              <div class="project-brand">
-                <span class="project-monogram monogram-indigo">SN</span>
-                <div>
-                  <span class="project-badge badge-progress">In Progress · Mobile App</span>
+              <div>
+                <div class="project-title-row">
                   <h3 class="project-title">SERVNET</h3>
-                  <span class="project-pkg">Flutter · Pre-Release Build</span>
+                  <span class="status-tag status-progress">In Progress</span>
                 </div>
+                <p class="project-desc">
+                  Cross-platform Flutter mobile application under active development for scalable service workflows and API-driven operations.
+                </p>
               </div>
             </div>
-
-            <p class="project-desc">
-              Cross-platform mobile application currently under active development, architected with Flutter &amp; Dart for scalable service workflows, responsive mobile UI/UX, and real-time backend connectivity.
-            </p>
-
-            <ul class="project-highlights">
-              <li>Modular clean architecture built for maintainability and smooth Android delivery</li>
-              <li>RESTful API integration, authentication workflows &amp; async state handling</li>
-              <li>Active development and QA testing ahead of Google Play release</li>
-            </ul>
 
             <div class="project-footer">
               <div class="tag-list">
                 <span class="tag">Flutter</span>
                 <span class="tag">Dart</span>
                 <span class="tag">REST APIs</span>
-                <span class="tag">In Development</span>
               </div>
               <button type="button" class="text-btn inspect-project-btn" data-project-id="servnet">
-                Inspect details &rarr;
+                Details &rarr;
               </button>
             </div>
           </article>
 
-          <!-- Card 5: CXGATE (In Progress) -->
-          <article class="project-card reveal" data-category="inprogress">
+          <!-- CXGATE -->
+          <article class="project-card project-compact reveal" data-category="inprogress">
             <div class="project-top">
-              <div class="project-brand">
-                <span class="project-monogram monogram-violet">CX</span>
-                <div>
-                  <span class="project-badge badge-progress">In Progress · Mobile App</span>
+              <div>
+                <div class="project-title-row">
                   <h3 class="project-title">CXGATE</h3>
-                  <span class="project-pkg">Flutter · Pre-Release Build</span>
+                  <span class="status-tag status-progress">In Progress</span>
                 </div>
+                <p class="project-desc">
+                  Upcoming Flutter mobile app designed to streamline operational and customer-facing gateway workflows.
+                </p>
               </div>
             </div>
-
-            <p class="project-desc">
-              Next-generation mobile application in active development, designed to streamline operational and customer-facing gateway workflows with fast performance and intuitive navigation.
-            </p>
-
-            <ul class="project-highlights">
-              <li>Responsive cross-platform interface focused on clean UX and reliability</li>
-              <li>Secure authentication flows, structured JSON handling &amp; backend sync</li>
-              <li>Ongoing feature implementation and release preparation for Play Store</li>
-            </ul>
 
             <div class="project-footer">
               <div class="tag-list">
                 <span class="tag">Flutter</span>
                 <span class="tag">Dart</span>
                 <span class="tag">Clean Architecture</span>
-                <span class="tag">In Development</span>
               </div>
               <button type="button" class="text-btn inspect-project-btn" data-project-id="cxgate">
-                Inspect details &rarr;
+                Details &rarr;
               </button>
             </div>
           </article>
 
-          <!-- Card 6: KIOSK WEB -->
-          <article class="project-card reveal" data-category="web">
+          <!-- KIOSK WEB -->
+          <article class="project-card project-compact reveal" data-category="web-iot">
             <div class="project-top">
-              <div class="project-brand">
-                <span class="project-monogram monogram-emerald">KW</span>
-                <div>
-                  <span class="project-badge">TV Display · Kiosk Web App</span>
+              <div>
+                <div class="project-title-row">
                   <h3 class="project-title">KIOSK WEB</h3>
-                  <span class="project-pkg">Client TV Screen Display Application</span>
+                  <span class="status-tag">TV Display</span>
                 </div>
+                <p class="project-desc">
+                  Large-screen TV display application built for company clients to present real-time dashboards and client information.
+                </p>
               </div>
             </div>
-
-            <p class="project-desc">
-              Dedicated TV screen display application built for company clients — presenting real-time information, company dashboards, and client-facing content cleanly on large-format displays.
-            </p>
-
-            <ul class="project-highlights">
-              <li>Large-screen TV layout designed for crisp readability and visual impact from a distance</li>
-              <li>Live API-driven updates and resilient continuous-display playback for unattended screens</li>
-              <li>Tailored for company client lobbies, offices, and reception display setups</li>
-            </ul>
 
             <div class="project-footer">
               <div class="tag-list">
-                <span class="tag">TV Display UI</span>
                 <span class="tag">Kiosk Web</span>
+                <span class="tag">TV UI</span>
                 <span class="tag">REST APIs</span>
-                <span class="tag">Client Displays</span>
               </div>
               <button type="button" class="text-btn inspect-project-btn" data-project-id="kioskweb">
-                Inspect details &rarr;
+                Details &rarr;
               </button>
             </div>
           </article>
 
-          <!-- Card 7: ESP8266 IoT Mobile Integration -->
-          <article class="project-card reveal" data-category="iot">
+          <!-- ESP8266 IoT -->
+          <article class="project-card project-compact reveal" data-category="web-iot">
             <div class="project-top">
-              <div class="project-brand">
-                <span class="project-monogram monogram-cyan">IO</span>
-                <div>
-                  <span class="project-badge">R&amp;D · Embedded IoT</span>
+              <div>
+                <div class="project-title-row">
                   <h3 class="project-title">ESP8266 Mobile Device Control</h3>
-                  <span class="project-pkg">SMEC Automation R&amp;D</span>
+                  <span class="status-tag">IoT · R&amp;D</span>
                 </div>
+                <p class="project-desc">
+                  Mobile control interfaces communicating with embedded ESP8266 hardware over Wi-Fi for live telemetry and remote control.
+                </p>
               </div>
             </div>
-
-            <p class="project-desc">
-              Cross-platform mobile control interfaces engineered to communicate directly with embedded ESP8266 hardware modules over Wi-Fi, enabling responsive remote actuation and live telemetry exchange.
-            </p>
-
-            <ul class="project-highlights">
-              <li>Wi-Fi-based bidirectional communication with ESP8266 microcontrollers</li>
-              <li>Real-time state synchronization, sensor readouts &amp; remote control triggers</li>
-              <li>Fault-tolerant async handling and responsive diagnostic UI</li>
-            </ul>
 
             <div class="project-footer">
               <div class="tag-list">
                 <span class="tag">Flutter</span>
                 <span class="tag">ESP8266</span>
                 <span class="tag">Wi-Fi IoT</span>
-                <span class="tag">Real-Time Data</span>
               </div>
               <button type="button" class="text-btn inspect-project-btn" data-project-id="iot">
-                Inspect details &rarr;
+                Details &rarr;
               </button>
             </div>
           </article>
 
-          <!-- Card 5: Freelance E-Commerce & Web Applications -->
-          <article class="project-card reveal" data-category="web">
+          <!-- Freelance E-Commerce & Web -->
+          <article class="project-card project-compact reveal" data-category="web-iot">
             <div class="project-top">
-              <div class="project-brand">
-                <span class="project-monogram monogram-rose">EC</span>
-                <div>
-                  <span class="project-badge">Freelance · Full-Stack</span>
-                  <h3 class="project-title">E-Commerce &amp; Custom Web Platforms</h3>
-                  <span class="project-pkg">Client &amp; Collaborative Builds</span>
+              <div>
+                <div class="project-title-row">
+                  <h3 class="project-title">E-Commerce &amp; Custom Web Apps</h3>
+                  <span class="status-tag">Freelance</span>
                 </div>
+                <p class="project-desc">
+                  Collaborative e-commerce builds and custom client websites using Python, Django/Flask, MySQL, and Bootstrap.
+                </p>
               </div>
             </div>
-
-            <p class="project-desc">
-              End-to-end e-commerce applications and custom client web solutions delivered in collaboration with fellow developers — combining clean mobile &amp; web interfaces with structured backend data management.
-            </p>
-
-            <ul class="project-highlights">
-              <li>Product catalog management, customer journeys &amp; REST API integration</li>
-              <li>Custom business websites built with Python, MySQL, HTML, CSS &amp; Bootstrap</li>
-              <li>Guided architecture, testing &amp; delivery for client and capstone systems</li>
-            </ul>
 
             <div class="project-footer">
               <div class="tag-list">
                 <span class="tag">Python</span>
                 <span class="tag">Django / Flask</span>
                 <span class="tag">MySQL</span>
-                <span class="tag">Bootstrap</span>
-                <span class="tag">Mobile &amp; Web</span>
               </div>
               <button type="button" class="text-btn inspect-project-btn" data-project-id="ecommerce">
-                Inspect details &rarr;
+                Details &rarr;
               </button>
             </div>
           </article>
@@ -709,381 +456,173 @@
       </div>
     </section>
 
-    <!-- Experience Section -->
-    <section class="section" id="experience">
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">03 / Career Timeline</span>
-          <h2 class="section-title">Work Experience</h2>
-          <p class="section-subtitle">4.5+ years spanning R&amp;D mobile development, operations leadership, freelance software delivery, and developer training.</p>
+        <div class="section-heading reveal">
+          <h2 class="section-title">Experience</h2>
         </div>
 
-        <div class="timeline">
-          <!-- Role 1 -->
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true">
-              <span class="timeline-dot is-current"></span>
-            </div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <div>
-                  <span class="timeline-period">Mar 2025 – Present</span>
-                  <h3 class="timeline-role">Mobile Application Developer — R&amp;D Department</h3>
-                  <p class="timeline-org">SMEC Technologies c/o SMEC Automation Pvt Ltd · <span>Kochi, India</span></p>
-                </div>
-                <span class="role-badge badge-current">Current Role</span>
-              </div>
-              <ul class="timeline-points">
-                <li>Design, develop, test, and maintain high-performance cross-platform mobile applications using <strong>Flutter &amp; Dart</strong> with clean, modular architecture.</li>
-                <li>Integrate RESTful APIs, JSON payloads, authentication workflows, and asynchronous data operations in collaboration with backend teams.</li>
-                <li>Own production Android builds, testing, performance optimization, and <strong>Google Play Store release management</strong> across 3 live apps (<strong>SMECIM, ProSet360, SMEC ERP</strong>) plus 2 upcoming apps in progress (<strong>SERVNET, CXGATE</strong>) and <strong>KIOSK WEB</strong>.</li>
-                <li>Engineer features for enterprise resource management, student campus workflows, and operational management platforms.</li>
-                <li>Integrate mobile apps with embedded hardware devices including <strong>ESP8266</strong> for Wi-Fi communication, real-time data exchange, and remote control.</li>
+        <div class="exp-list">
+          <article class="exp-item reveal">
+            <div class="exp-period">Mar 2025 – Present</div>
+            <div class="exp-content">
+              <h3>Mobile Application Developer (R&amp;D)</h3>
+              <p class="exp-org">SMEC Technologies · Kochi, India</p>
+              <ul class="exp-points">
+                <li>Build and ship cross-platform Flutter &amp; Dart apps (3 live on Google Play, 2 in development) plus KIOSK WEB client TV displays.</li>
+                <li>Integrate REST APIs, authentication, Google Play releases, and ESP8266 Wi-Fi hardware control.</li>
               </ul>
-              <div class="tag-list">
-                <span class="tag">Flutter</span>
-                <span class="tag">Dart</span>
-                <span class="tag">REST APIs</span>
-                <span class="tag">ESP8266</span>
-                <span class="tag">Play Console</span>
-              </div>
             </div>
           </article>
 
-          <!-- Role 2 -->
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true">
-              <span class="timeline-dot"></span>
-            </div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <div>
-                  <span class="timeline-period">Feb 2024 – Feb 2025</span>
-                  <h3 class="timeline-role">Operations Manager</h3>
-                  <p class="timeline-org">Yu Collective · <span>Kochi, India</span></p>
-                </div>
-                <span class="role-badge">Operations &amp; Web</span>
-              </div>
-              <ul class="timeline-points">
-                <li>Led ongoing software and website maintenance initiatives to ensure reliable uptime, performance, and user experience.</li>
-                <li>Managed daily operational workflows while introducing technology-driven process improvements across teams.</li>
-                <li>Coordinated inventory, order fulfillment, and logistics operations to raise operational accuracy and speed.</li>
-                <li>Partnered with stakeholders and delivered timely customer &amp; technical support aligned with business goals.</li>
+          <article class="exp-item reveal">
+            <div class="exp-period">Feb 2024 – Feb 2025</div>
+            <div class="exp-content">
+              <h3>Operations Manager</h3>
+              <p class="exp-org">Yu Collective · Kochi, India</p>
+              <ul class="exp-points">
+                <li>Managed website maintenance, daily operations, inventory, order fulfillment, and technical support.</li>
               </ul>
-              <div class="tag-list">
-                <span class="tag">Website Maintenance</span>
-                <span class="tag">Operations</span>
-                <span class="tag">Process Optimization</span>
-                <span class="tag">Technical Support</span>
-              </div>
             </div>
           </article>
 
-          <!-- Role 3 -->
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true">
-              <span class="timeline-dot"></span>
-            </div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <div>
-                  <span class="timeline-period">Oct 2022 – Feb 2025</span>
-                  <h3 class="timeline-role">Freelance Developer</h3>
-                  <p class="timeline-org">Independent &amp; Collaborative Projects · <span>Kerala, India</span></p>
-                </div>
-                <span class="role-badge">Freelance</span>
-              </div>
-              <ul class="timeline-points">
-                <li>Collaborated with fellow developers to deliver e-commerce mobile and web applications covering product management, UI workflows, and API integration.</li>
-                <li>Built custom client websites and web apps using <strong>Python, HTML, CSS, Bootstrap, and MySQL</strong>.</li>
-                <li>Supported clients and final-year engineering students with full software lifecycle execution — design, database modeling, debugging, and on-time delivery.</li>
+          <article class="exp-item reveal">
+            <div class="exp-period">Oct 2022 – Feb 2025</div>
+            <div class="exp-content">
+              <h3>Freelance Developer</h3>
+              <p class="exp-org">Independent &amp; Collaborative Projects · Kerala</p>
+              <ul class="exp-points">
+                <li>Delivered e-commerce mobile/web apps and custom business sites using Python, MySQL, Bootstrap, and REST APIs.</li>
               </ul>
-              <div class="tag-list">
-                <span class="tag">E-Commerce</span>
-                <span class="tag">Python</span>
-                <span class="tag">MySQL</span>
-                <span class="tag">HTML / CSS / Bootstrap</span>
-                <span class="tag">Mobile &amp; APIs</span>
-              </div>
             </div>
           </article>
 
-          <!-- Role 4 -->
-          <article class="timeline-item reveal">
-            <div class="timeline-marker" aria-hidden="true">
-              <span class="timeline-dot"></span>
-            </div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <div>
-                  <span class="timeline-period">Jun 2022 – Dec 2023</span>
-                  <h3 class="timeline-role">Software Engineer &amp; Technical Trainer</h3>
-                  <p class="timeline-org">Regional Technologies · <span>Calicut, India</span></p>
-                </div>
-                <span class="role-badge">Engineering &amp; Training</span>
-              </div>
-              <ul class="timeline-points">
-                <li>Developed and guided practical mobile application projects using <strong>Android Java and Flutter</strong>.</li>
-                <li>Conducted structured hands-on technical training in Android development, Flutter, <strong>Python, Django, Flask, MySQL, HTML, CSS, and Bootstrap</strong>.</li>
-                <li>Mentored aspiring developers on responsive UI implementation, API connectivity, database design, clean coding, and systematic debugging.</li>
-                <li>Guided learners through industry-oriented, project-based engineering workflows from concept to working applications.</li>
+          <article class="exp-item reveal">
+            <div class="exp-period">Jun 2022 – Dec 2023</div>
+            <div class="exp-content">
+              <h3>Software Engineer &amp; Technical Trainer</h3>
+              <p class="exp-org">Regional Technologies · Calicut, India</p>
+              <ul class="exp-points">
+                <li>Developed Android Java &amp; Flutter projects and trained learners in Flutter, Python (Django/Flask), MySQL, and frontend web development.</li>
               </ul>
-              <div class="tag-list">
-                <span class="tag">Android Java</span>
-                <span class="tag">Flutter</span>
-                <span class="tag">Python / Django / Flask</span>
-                <span class="tag">MySQL</span>
-                <span class="tag">Technical Mentoring</span>
-              </div>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Skills & Technical Architecture Section -->
-    <section class="section section-alt" id="skills">
+    <!-- Skills & Education -->
+    <section class="section" id="skills">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">04 / Technical Stack</span>
-          <h2 class="section-title">Skills &amp; Capabilities</h2>
-          <p class="section-subtitle">Tools, frameworks, and engineering practices used daily across production mobile development, IoT R&amp;D, and technical training.</p>
-        </div>
-
-        <div class="skills-grid">
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <span class="skill-index">01</span>
-              <h3>Mobile Engineering</h3>
-              <span class="skill-tier">Primary Focus</span>
-            </div>
-            <p class="skill-summary">End-to-end cross-platform and native Android application development from architecture to Google Play release.</p>
-            <div class="skill-chips">
-              <span class="skill-chip is-core">Flutter</span>
-              <span class="skill-chip is-core">Dart</span>
-              <span class="skill-chip is-core">Android (Java)</span>
-              <span class="skill-chip">Google Play Console</span>
-              <span class="skill-chip">Clean Architecture</span>
-              <span class="skill-chip">UI/UX Implementation</span>
-              <span class="skill-chip">App Debugging &amp; Profiling</span>
-            </div>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <span class="skill-index">02</span>
-              <h3>Backend, APIs &amp; Databases</h3>
-              <span class="skill-tier">Full-Stack</span>
-            </div>
-            <p class="skill-summary">Connecting mobile and web clients to reliable backend services, relational databases, and secure auth flows.</p>
-            <div class="skill-chips">
-              <span class="skill-chip is-core">RESTful APIs</span>
-              <span class="skill-chip is-core">Python</span>
-              <span class="skill-chip is-core">MySQL / SQL</span>
-              <span class="skill-chip">Django</span>
-              <span class="skill-chip">Flask</span>
-              <span class="skill-chip">Node.js</span>
-              <span class="skill-chip">PHP</span>
-              <span class="skill-chip">JSON &amp; Async Flows</span>
-              <span class="skill-chip">Authentication Workflows</span>
-            </div>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <span class="skill-index">03</span>
-              <h3>Web Frontend</h3>
-              <span class="skill-tier">UI &amp; Web</span>
-            </div>
-            <p class="skill-summary">Building responsive web interfaces and mentoring full-stack learners on clean semantic frontend practices.</p>
-            <div class="skill-chips">
-              <span class="skill-chip is-core">HTML5</span>
-              <span class="skill-chip is-core">CSS3</span>
-              <span class="skill-chip is-core">Bootstrap</span>
-              <span class="skill-chip">React</span>
-              <span class="skill-chip">Responsive Web Design</span>
-            </div>
-          </article>
-
-          <article class="skill-card reveal">
-            <div class="skill-card-head">
-              <span class="skill-index">04</span>
-              <h3>IoT, Mentoring &amp; Delivery</h3>
-              <span class="skill-tier">R&amp;D &amp; Leadership</span>
-            </div>
-            <p class="skill-summary">Hardware-to-mobile communication paired with project-based teaching and operational leadership.</p>
-            <div class="skill-chips">
-              <span class="skill-chip is-core">ESP8266 Integration</span>
-              <span class="skill-chip is-core">Technical Training</span>
-              <span class="skill-chip">Wi-Fi Remote Control</span>
-              <span class="skill-chip">Project Mentoring</span>
-              <span class="skill-chip">Code Review &amp; Testing</span>
-              <span class="skill-chip">Operations Management</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education & Languages Section -->
-    <section class="section" id="education">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">05 / Credentials</span>
-          <h2 class="section-title">Education &amp; Languages</h2>
-        </div>
-
-        <div class="edu-layout">
-          <div class="edu-list">
-            <article class="edu-card reveal">
-              <div class="edu-meta">
-                <span class="edu-date">Dec 2023 – Mar 2026</span>
-                <span class="edu-eqf">EQF Level 6</span>
+        <div class="skills-edu-grid">
+          <div class="reveal">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-list">
+              <div class="skill-group">
+                <h3>Mobile</h3>
+                <div class="skill-chips">
+                  <span class="skill-chip is-core">Flutter</span>
+                  <span class="skill-chip is-core">Dart</span>
+                  <span class="skill-chip is-core">Android (Java)</span>
+                  <span class="skill-chip">Google Play Console</span>
+                  <span class="skill-chip">Clean Architecture</span>
+                </div>
               </div>
-              <h3>B.Tech in Computer Engineering <span class="edu-note">(Working Professional)</span></h3>
-              <p class="edu-school">Government Model Engineering College, Thrikkakara · Ernakulam, India</p>
-            </article>
 
-            <article class="edu-card reveal">
-              <div class="edu-meta">
-                <span class="edu-date">Jun 2020 – May 2022</span>
-                <span class="edu-eqf">EQF Level 5</span>
+              <div class="skill-group">
+                <h3>Backend &amp; Databases</h3>
+                <div class="skill-chips">
+                  <span class="skill-chip is-core">REST APIs</span>
+                  <span class="skill-chip is-core">Python</span>
+                  <span class="skill-chip is-core">MySQL</span>
+                  <span class="skill-chip">Django</span>
+                  <span class="skill-chip">Flask</span>
+                  <span class="skill-chip">Node.js</span>
+                  <span class="skill-chip">PHP</span>
+                </div>
               </div>
-              <h3>Diploma in Computer Engineering</h3>
-              <p class="edu-school">Government Polytechnic College · Mananthavady, India</p>
-            </article>
 
-            <div class="edu-secondary-grid">
-              <article class="edu-card edu-compact reveal">
-                <span class="edu-date">Jul 2018 – Mar 2020</span>
-                <h3>Higher Secondary</h3>
-                <p class="edu-school">St. Joseph's HSS · Kallody, Wayanad</p>
-              </article>
-
-              <article class="edu-card edu-compact reveal">
-                <span class="edu-date">Jul 2015 – Mar 2018</span>
-                <h3>High School</h3>
-                <p class="edu-school">Government Technical High School · Mananthavady</p>
-              </article>
+              <div class="skill-group">
+                <h3>Web, IoT &amp; Mentoring</h3>
+                <div class="skill-chips">
+                  <span class="skill-chip">HTML5 &amp; CSS3</span>
+                  <span class="skill-chip">Bootstrap</span>
+                  <span class="skill-chip">React</span>
+                  <span class="skill-chip is-core">ESP8266 IoT</span>
+                  <span class="skill-chip">Technical Training</span>
+                </div>
+              </div>
             </div>
           </div>
 
-          <aside class="languages-card reveal" aria-label="Language proficiency">
-            <h3>Languages</h3>
-            <p class="lang-intro">Fluent communicator across technical teams, client consultations, and classroom training sessions.</p>
-
-            <div class="lang-block">
-              <div class="lang-head">
-                <strong>Malayalam</strong>
-                <span class="lang-badge">Mother Tongue</span>
+          <div class="reveal" id="education">
+            <h2 class="section-title">Education</h2>
+            <div class="edu-simple-list">
+              <div class="edu-row">
+                <span class="edu-date">2023 – 2026</span>
+                <h3>B.Tech in Computer Engineering</h3>
+                <p>Government Model Engineering College, Thrikkakara, Ernakulam</p>
               </div>
-              <p class="lang-detail">Native fluency across speaking, reading, and writing.</p>
-            </div>
 
-            <div class="lang-block">
-              <div class="lang-head">
-                <strong>English</strong>
-                <span class="lang-badge">Proficient (C1 / B2)</span>
+              <div class="edu-row">
+                <span class="edu-date">2020 – 2022</span>
+                <h3>Diploma in Computer Engineering</h3>
+                <p>Government Polytechnic College, Mananthavady</p>
               </div>
-              <dl class="cefr-grid">
-                <div class="cefr-item">
-                  <dt>Listening</dt>
-                  <dd>C1</dd>
-                </div>
-                <div class="cefr-item">
-                  <dt>Reading</dt>
-                  <dd>C1</dd>
-                </div>
-                <div class="cefr-item">
-                  <dt>Writing</dt>
-                  <dd>C1</dd>
-                </div>
-                <div class="cefr-item">
-                  <dt>Spoken Production</dt>
-                  <dd>B2</dd>
-                </div>
-                <div class="cefr-item">
-                  <dt>Spoken Interaction</dt>
-                  <dd>B2</dd>
-                </div>
-              </dl>
+
+              <div class="edu-row edu-meta-row">
+                <span class="edu-date">Languages</span>
+                <p><strong>Malayalam</strong> (Native) · <strong>English</strong> (Proficient — C1 / B2)</p>
+              </div>
             </div>
-          </aside>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- Contact -->
     <section class="section section-alt" id="contact">
       <div class="container">
         <div class="contact-shell reveal">
           <div class="contact-info">
-            <span class="eyebrow">06 / Connect</span>
-            <h2 class="section-title">Let's build something dependable together.</h2>
+            <h2 class="section-title">Get in Touch</h2>
             <p class="contact-lead">
-              Whether you're looking for a Flutter &amp; Android developer to ship a production mobile application, integrate embedded hardware, or lead practical software training — I'd love to hear from you.
+              Open to mobile application development opportunities, freelance projects, and technical training collaborations.
             </p>
-
-            <div class="contact-store-links">
-              <span class="contact-label">Published Apps on Google Play</span>
-              <div class="store-pill-row">
-                <a href="https://play.google.com/store/apps/details?id=com.smecim.app" target="_blank" rel="noopener noreferrer" class="store-pill">SMECIM &nearr;</a>
-                <a href="https://play.google.com/store/apps/details?id=com.smec.proset360" target="_blank" rel="noopener noreferrer" class="store-pill">ProSet360 &nearr;</a>
-                <a href="https://play.google.com/store/apps/details?id=com.lenovo.erp" target="_blank" rel="noopener noreferrer" class="store-pill">SMEC ERP &nearr;</a>
-              </div>
+            <div class="store-pill-row">
+              <a href="https://play.google.com/store/apps/details?id=com.smecim.app" target="_blank" rel="noopener noreferrer" class="store-pill">SMECIM &nearr;</a>
+              <a href="https://play.google.com/store/apps/details?id=com.smec.proset360" target="_blank" rel="noopener noreferrer" class="store-pill">ProSet360 &nearr;</a>
+              <a href="https://play.google.com/store/apps/details?id=com.lenovo.erp" target="_blank" rel="noopener noreferrer" class="store-pill">SMEC ERP &nearr;</a>
             </div>
           </div>
 
           <div class="contact-cards">
             <div class="contact-row">
-              <div class="contact-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                </svg>
-              </div>
               <div class="contact-row-text">
                 <span class="contact-label">Email</span>
                 <a href="mailto:aiswaryakrishnaaa847@gmail.com">aiswaryakrishnaaa847@gmail.com</a>
               </div>
-              <button type="button" class="copy-mini-btn copy-trigger" data-copy="aiswaryakrishnaaa847@gmail.com" aria-label="Copy email address">Copy</button>
+              <button type="button" class="copy-mini-btn copy-trigger" data-copy="aiswaryakrishnaaa847@gmail.com">Copy</button>
             </div>
 
             <div class="contact-row">
-              <div class="contact-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                </svg>
-              </div>
               <div class="contact-row-text">
                 <span class="contact-label">Phone</span>
                 <a href="tel:+919446289847">(+91) 94462 89847</a>
               </div>
-              <button type="button" class="copy-mini-btn copy-trigger" data-copy="+919446289847" aria-label="Copy phone number">Copy</button>
+              <button type="button" class="copy-mini-btn copy-trigger" data-copy="+919446289847">Copy</button>
             </div>
 
             <div class="contact-row">
-              <div class="contact-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                  <rect x="2" y="9" width="4" height="12"></rect>
-                  <circle cx="4" cy="4" r="2"></circle>
-                </svg>
-              </div>
               <div class="contact-row-text">
                 <span class="contact-label">LinkedIn</span>
                 <a href="https://www.linkedin.com/in/aiswarya-krishnaa" target="_blank" rel="noopener noreferrer">linkedin.com/in/aiswarya-krishnaa</a>
               </div>
-              <a href="https://www.linkedin.com/in/aiswarya-krishnaa" target="_blank" rel="noopener noreferrer" class="copy-mini-btn" aria-label="Open LinkedIn profile">Open &nearr;</a>
+              <a href="https://www.linkedin.com/in/aiswarya-krishnaa" target="_blank" rel="noopener noreferrer" class="copy-mini-btn">Open &nearr;</a>
             </div>
 
             <div class="contact-row">
-              <div class="contact-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
-                  <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-              </div>
               <div class="contact-row-text">
                 <span class="contact-label">Location</span>
                 <span>Kochi &amp; Wayanad, Kerala, India</span>
@@ -1098,15 +637,11 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div class="footer-left">
-        <span class="brand-mark brand-mark-sm" aria-hidden="true">AK</span>
-        <span>&copy; <span id="footer-year">2026</span> Aiswarya Krishna. Crafted with precision in Kerala, India.</span>
-      </div>
+      <span>&copy; <span id="footer-year">2026</span> Aiswarya Krishna</span>
       <div class="footer-links">
         <a href="https://www.linkedin.com/in/aiswarya-krishnaa" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="assets/aiswaryakrishnaappdevcv.pdf" download="Aiswarya_Krishna_CV.pdf">Download CV</a>
         <a href="mailto:aiswaryakrishnaaa847@gmail.com">Email</a>
-        <a href="#top">Back to top &uarr;</a>
       </div>
     </div>
   </footer>
@@ -1116,12 +651,12 @@
     <div class="modal-card">
       <div class="modal-head">
         <div>
-          <span class="project-badge badge-live" id="modal-badge">Google Play</span>
+          <span class="status-tag status-live" id="modal-badge">Google Play</span>
           <h3 id="modal-title">Project Title</h3>
           <p class="modal-pkg" id="modal-pkg"></p>
         </div>
         <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close project details">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="18" y1="6" x2="6" y2="18"></line>
             <line x1="6" y1="6" x2="18" y2="18"></line>
           </svg>
@@ -1130,15 +665,15 @@
       <div class="modal-body">
         <p class="modal-overview" id="modal-overview"></p>
         <div class="modal-section" id="modal-gallery-section" hidden>
-          <h4>App Screenshots <span class="modal-hint">(click any screen to enlarge)</span></h4>
+          <h4>Screenshots <span class="modal-hint">(click to enlarge)</span></h4>
           <div class="modal-gallery" id="modal-gallery"></div>
         </div>
         <div class="modal-section">
-          <h4>Key Capabilities &amp; Engineering Scope</h4>
+          <h4>Key Highlights</h4>
           <ul class="modal-list" id="modal-features"></ul>
         </div>
         <div class="modal-section">
-          <h4>Technology Stack</h4>
+          <h4>Tech Stack</h4>
           <div class="tag-list" id="modal-tags"></div>
         </div>
       </div>
@@ -1157,7 +692,7 @@
         <div class="lightbox-controls">
           <span class="lightbox-counter" id="lightbox-counter">1 / 1</span>
           <button type="button" class="icon-btn lightbox-close" id="lightbox-close" aria-label="Close screenshot viewer">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="18" y1="6" x2="6" y2="18"></line>
               <line x1="6" y1="6" x2="18" y2="18"></line>
             </svg>
@@ -1175,7 +710,7 @@
     </div>
   </div>
 
-  <!-- Toast Notification -->
+  <!-- Toast -->
   <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="script.js"></script>
