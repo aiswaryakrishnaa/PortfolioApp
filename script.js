@@ -157,6 +157,63 @@
           short: 'Apply Leave'
         }
       ]
+    },
+    cxgate: {
+      appName: 'CX-Gate',
+      framed: false,
+      playUrl: null,
+      screens: [
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.26%20PM%20(3).jpeg',
+          title: 'Company Workflow Hub Dashboard',
+          short: 'Dashboard'
+        },
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.24%20PM%20(1).jpeg',
+          title: 'Shipment Workflow & Approval Tracking',
+          short: 'Shipments'
+        },
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.26%20PM%20(1).jpeg',
+          title: 'End-to-End Document Flow Pipeline',
+          short: 'Doc Flow'
+        },
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.25%20PM.jpeg',
+          title: 'Shipment Documents & Multi-Party Status',
+          short: 'Documents'
+        },
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.27%20PM.jpeg',
+          title: 'Bill of Lading & Customs Verification',
+          short: 'Customs'
+        },
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.25%20PM%20(2).jpeg',
+          title: 'Interactive A4 Commercial Invoice Editor',
+          short: 'Invoice'
+        },
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.25%20PM%20(1).jpeg',
+          title: 'Dynamic Document Form & Autofill Keys',
+          short: 'Doc Form'
+        },
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.26%20PM.jpeg',
+          title: 'HSN Finder & GST / Duty Rate Lookup',
+          short: 'HSN Finder'
+        },
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.27%20PM%20(1).jpeg',
+          title: 'HSN Master — Chapters Management',
+          short: 'HSN Master'
+        },
+        {
+          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.27%20PM%20(2).jpeg',
+          title: 'HSN Master — Subheadings & Tariffs',
+          short: 'Subheadings'
+        }
+      ]
     }
   };
 
@@ -240,17 +297,18 @@
       playUrl: null
     },
     cxgate: {
-      badge: 'In Progress · Mobile Application',
-      title: 'CXGATE — Mobile Application (In Progress)',
-      pkg: 'Flutter · Pre-Release Development',
-      galleryKey: null,
-      overview: 'CXGATE is an upcoming cross-platform mobile application currently in active development, engineered for fast, reliable operational and gateway workflows.',
+      badge: 'Google Play · Export & Customs Platform',
+      title: 'CX-Gate — Export, Shipping & Customs Workflow App',
+      pkg: 'Google Play Release · Flutter & Dart',
+      galleryKey: 'cxgate',
+      overview: 'CX-Gate is a company workflow platform connecting exporters, shipping companies, and customs authorities in one workspace — streamlining shipment tracking, A4 commercial document editing, multi-stage approvals, and HSN tariff lookup.',
       features: [
-        'Responsive Flutter UI/UX crafted for intuitive navigation and dependable field or business usage.',
-        'Secure authentication, JSON API integration, and performance-conscious state management.',
-        'Currently progressing through build stabilization and Google Play release preparation.'
+        'Role-based Company Workflow Hub coordinating Exporter, Shipping Company, and Customs Authority stages.',
+        'End-to-end Shipment Workflow & Document Flow pipeline tracking Commercial Invoice, Packing List, Bill of Lading, and Bill of Entry approvals.',
+        'Interactive tap-to-edit A4 document templates with dynamic autofill form keys and live preview.',
+        'Built-in HSN Finder and HSN Master module for Chapters, Headings, Subheadings, and GST/customs duty lookup.'
       ],
-      tags: ['Flutter', 'Dart', 'Android', 'Authentication', 'API Integration', 'In Progress'],
+      tags: ['Flutter', 'Dart', 'Android', 'Customs Workflow', 'Document Editor', 'HSN Master', 'Google Play'],
       playUrl: null
     },
     kioskweb: {
@@ -438,8 +496,8 @@
   const showcaseTabs = Array.from(document.querySelectorAll('.showcase-tab'));
   const phoneFrame = document.getElementById('phone-frame');
   const phoneScreen = document.getElementById('phone-screen');
-  const appKeys = ['smecim', 'proset360', 'erp'];
-  const shotIndexByApp = { smecim: 0, proset360: 0, erp: 0 };
+  const appKeys = ['smecim', 'proset360', 'erp', 'cxgate'];
+  const shotIndexByApp = { smecim: 0, proset360: 0, erp: 0, cxgate: 0 };
   let activeAppKey = 'smecim';
   let activeAppIndex = 0;
   let cycleTimer = null;
@@ -486,10 +544,19 @@
             <button type="button" class="shot-nav-btn" data-shot-dir="1" aria-label="Next screenshot">&rsaquo;</button>
           </div>
         </div>
-        <a href="${gallery.playUrl}" target="_blank" rel="noopener noreferrer" class="phone-play-cta">
-          <span>Open on Google Play &nearr;</span>
-        </a>
+        ${gallery.playUrl
+          ? `<a href="${gallery.playUrl}" target="_blank" rel="noopener noreferrer" class="phone-play-cta"><span>Open on Google Play &nearr;</span></a>`
+          : `<button type="button" class="phone-play-cta" id="hero-open-details"><span>View App Details &amp; Screens &rarr;</span></button>`
+        }
       `;
+
+      const detailsBtn = document.getElementById('hero-open-details');
+      if (detailsBtn) {
+        detailsBtn.addEventListener('click', () => {
+          stopAutoCycle();
+          openProjectModal(key);
+        });
+      }
 
       const stage = document.getElementById('hero-shot-stage');
       if (stage) {
@@ -610,7 +677,7 @@
 
     lastFocusedEl = document.activeElement;
     modalBadge.textContent = data.badge;
-    modalBadge.className = 'status-tag' + (data.playUrl ? ' status-live' : data.badge.includes('In Progress') ? ' status-progress' : '');
+    modalBadge.className = 'status-tag' + ((data.playUrl || data.badge.includes('Google Play')) ? ' status-live' : data.badge.includes('In Progress') ? ' status-progress' : '');
     modalTitle.textContent = data.title;
     modalPkg.textContent = data.pkg;
     modalOverview.textContent = data.overview;

@@ -430,14 +430,15 @@ img, svg {
 }
 
 .showcase-tab {
-  padding: 5px 12px;
+  padding: 5px 10px;
   border: none;
   background: transparent;
   border-radius: 7px;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 500;
   color: var(--text-secondary);
   cursor: pointer;
+  white-space: nowrap;
   transition: all var(--transition);
 }
 
@@ -563,6 +564,7 @@ img, svg {
 }
 
 .phone-play-cta {
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -574,6 +576,7 @@ img, svg {
   color: var(--text);
   font-size: 0.78rem;
   font-weight: 500;
+  cursor: pointer;
   transition: border-color var(--transition), color var(--transition);
 }
 
@@ -679,8 +682,8 @@ img, svg {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
   align-items: stretch;
 }
 
