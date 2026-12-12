@@ -164,7 +164,7 @@
       playUrl: null,
       screens: [
         {
-          src: 'assets/cxgate/WhatsApp%20Image%202026-12-12%20at%202.28.26%20PM%20(3).jpeg',
+          src: 'assets/cxgate/homepage.jpeg',
           title: 'Company Workflow Hub Dashboard',
           short: 'Dashboard'
         },
