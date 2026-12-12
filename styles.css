@@ -883,9 +883,14 @@ img, svg {
   margin: 10px 0 0;
   padding-left: 18px;
   display: grid;
-  gap: 5px;
+  gap: 6px;
   font-size: 0.9rem;
   color: var(--text-secondary);
+}
+
+.exp-points strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
 /* Skills & Education */
